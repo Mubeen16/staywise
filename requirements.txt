@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+faker
+jupyter
+matplotlib
+seaborn
+mlflow
+fastapi
+uvicorn
+django
+djangorestframework
+psycopg2-binary
+evidently
